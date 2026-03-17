@@ -1,0 +1,31 @@
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  font-size: 14px;
+}
+
+th,
+td {
+  padding: 10px 12px;
+  text-align: left;
+}
+
+thead {
+  background-color: #f4f6f8;
+  border-bottom: 2px solid #ddd;
+}
+
+tbody tr {
+  border-bottom: 1px solid #eee;
+}
+
+/* Vekslende bakgrunn */
+tbody tr:nth-child(odd) {
+  background-color: #e4e3f5;
+}
+
+/* Hover-effekt */
+tbody tr:hover {
+  background-color: #f1f5ff;
+}
